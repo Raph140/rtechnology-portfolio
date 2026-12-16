@@ -1,0 +1,33 @@
+/* V7 — déclinaison blanche. Structure, photos et fonctionnalités inchangées. */
+:root{color-scheme:light;--paper:#ffffff;--ink:#22262b;--muted:#5e656b;--line:#e5e7e9;--white:#fff;--red:#c91e35}
+body{background:#fff;color:var(--ink)}
+.contact-bar{background:#fff;color:#5e656b;border-bottom:1px solid var(--line)}
+.header,body[data-page="accueil"] .header{background:#fffffff7;border-bottom:1px solid var(--line);box-shadow:0 4px 22px #19232d08}
+body[data-page="accueil"] .header{margin-bottom:0}
+.header .brand img{background:transparent;object-fit:contain}
+.header nav a{color:#454a50}.header nav a.active{color:var(--red);box-shadow:inset 0 -1px var(--red)}.header nav a:hover,.header nav a:not(.active):hover{color:var(--red)}
+.header .topcta{background:#22262b;border-color:#22262b;color:#fff}.header .topcta b{color:white}.menu{color:var(--ink)}
+.pill.light{background:#fff;border-color:#d6d9dc;color:var(--ink)}.pill.dark{background:#22262b;color:white}.pill.red{background:var(--red);color:white}.pill.red b{color:var(--red)}
+.signature{background:#f8f8f8;min-height:clamp(620px,78vh,820px);padding-top:80px;padding-bottom:110px}
+.signature-photo{inset:0 0 0 28%;opacity:1}
+.signature:before{background:linear-gradient(90deg,#fff 0%,#fff 25%,#fffffff7 34%,#ffffffe0 43%,#ffffff40 61%,transparent 82%),linear-gradient(0deg,#fff 0%,#ffffffaa 7%,transparent 23%)}
+.signature-copy{color:var(--ink)}.signature-copy .eyebrow{color:#60666b}.signature h1,.signature h1 em{color:#24272c}.signature p{color:#42494f}.signature-link{color:#333b42;border-bottom-color:#adb2b7}
+.signature-index{top:28px;color:#fff;background:#20262cba;padding:12px 15px;border-left:2px solid var(--red)}.signature-bottom{color:#4f555b;border-color:#d6d9dc}.signature-bottom a{color:var(--ink)}.photo-label{color:#41474b;background:#ffffffdb;padding:4px 8px}
+.expertise-rail{background:#fff;border-color:var(--line)}.expertise-rail a{border-color:#e0e3e5}.expertise-rail strong{color:var(--ink)}.expertise-rail small,.expertise-rail b{color:var(--muted)}.expertise-rail a>span{color:var(--red)}
+.section-head h2,.editorial-text h2,.section-head h2 em,.editorial-text h2 em,.digital-intro h2,.page-head h1,.page-head h1 em{color:var(--ink)}
+.section-head p,.editorial-text p,.digital-intro p,.page-head p,.eyebrow,.reference-intro{color:var(--muted)}
+.quiet-link{color:#343b42;border-color:#afb5ba}.quiet-link:hover{color:var(--red)}
+.editorial-image{background:#f2f3f4}.editorial-image strong{color:white}
+.service-tile,.project,.solution,.service,.about-card,.value{color:var(--ink);background:white}.tile-visual,.thumb,.shot,.art-thumb{background-color:#f1f2f4}.tile-content h3,.caption h3{color:var(--ink)}.tile-content p,.caption p{color:var(--muted)}.tile-content>span:first-child{color:var(--red)}.tile-arrow,.caption .circle{color:var(--ink);border-color:#d5d9dc;background:white}.caption{border-color:var(--line)}
+.digital-layout{border-color:var(--line)}.digital-selector-head,.digital-meta{color:#656b71}.digital-option{color:#343a40;border-color:var(--line)}.digital-option small,.digital-no,.digital-arr{color:#686f76}.digital-option.active strong,.digital-option:hover strong{color:var(--ink)}.digital-option.active .digital-no,.digital-option.active .digital-arr{color:var(--red)}.digital-option.active{border-color:var(--red)}
+.digital-browser{background:#fff;border-color:#d6d9dc;box-shadow:0 16px 40px #24313c14}.digital-toolbar{background:#f5f6f7;color:#555c63;border-color:#e1e4e7}.digital-toolbar-end{color:#60676e}.digital-dots i{background:#a2a8ad}.digital-dots i:first-child{background:var(--red)}.digital-browser img{background:#f4f5f6}.digital-caption strong{color:var(--ink)}.digital-caption small{color:var(--muted)}
+.filter{background:white;color:#4a5158;border-color:#d9dde0}.filter:hover{border-color:var(--red);color:var(--red)}.filter.active,.filter.active:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.process-grid article{background:#f5f6f7;border-color:#e0e3e5}.process-grid h3{color:var(--ink)}.process-grid p,.value p{color:var(--muted)}.process-grid span{color:var(--red)}
+.service{border-color:#e0e3e5}.service button{background:#fff;color:var(--ink)}.service .details,.solution .body p,.about-story p{color:var(--muted)}.solution{border-color:var(--line)}.solution .body h2,.about-story h2{color:var(--ink)}.about-hero{background:#f5f6f7}.value{border-color:var(--line)}
+.contact-info,.cta{background:#f5f6f7;color:var(--ink);border-color:#e5e7e9}.cta .eyebrow,.contact-info .eyebrow{color:var(--muted)}.cta h2,.contact-info h2{color:var(--ink)}.contact-info p{color:#4d555d}
+form{background:#fff;border-color:#e0e3e5}form label{color:#414950}form input,form select,form textarea{background:#fafafa;color:var(--ink);border-color:#d7dce0}form input::placeholder,form textarea::placeholder{color:#777e84}
+.corporate-footer{background:#f5f6f7;border-color:#e0e3e5;color:var(--muted)}.corporate-footer h3{color:var(--ink)}.corporate-footer p,.corporate-footer a{color:#545c63}.corporate-footer .pill.red{color:#fff}.foot-bottom{border-color:#dce0e3;color:var(--muted)}
+dialog{background:#fff;color:var(--ink);border-color:#d9dde0}.dialog-head .circle,.dialog-controls button{background:#f4f5f6;color:var(--ink);border-color:#dce0e3}.dialog-controls button.active{background:var(--red);color:white;border-color:var(--red)}#dimage{background:#f1f2f4}
+#toast{background:var(--ink);color:#fff}
+@media(max-width:850px){body[data-page="accueil"] .header{margin-bottom:0}.header nav.open{background:white}.signature{min-height:580px;padding-top:52px}.signature-photo{inset:0}.signature:before{background:linear-gradient(90deg,#fff 0%,#fffffff5 22%,#ffffffd9 48%,#ffffff55 100%),linear-gradient(0deg,#fff 0%,#ffffffaa 9%,transparent 30%)}.signature-copy{max-width:530px}}
+@media(max-width:520px){.signature{min-height:550px;padding-top:48px;padding-bottom:90px}.signature:before{background:linear-gradient(90deg,#fffffff7 0%,#ffffffe8 40%,#ffffff99 100%),linear-gradient(0deg,#fff,transparent 28%)}.signature-photo img{object-position:65% center}.signature .actions{gap:12px}.signature-link{font-size:10px}}
