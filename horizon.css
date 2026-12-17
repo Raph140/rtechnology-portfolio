@@ -3,7 +3,7 @@
 :root{color-scheme:light;--paper:#f5f2eb;--ink:#182b32;--muted:#526369;--line:#d8d9d2;--white:#fffdf8;--warm:#93683e;--red:#183c4d;--sky:#b6cbd7;--navy:#183c4d}
 body{background:var(--paper);color:var(--ink)}
 .shell{max-width:1600px;position:relative;isolation:isolate}
-body[data-page="accueil"] .shell:before{content:"";position:absolute;z-index:-1;top:0;left:0;right:0;height:850px;background:linear-gradient(0deg,var(--paper) 0%,transparent 28%),linear-gradient(90deg,#e8e5d950,#b4d1e025),url('assets/city-sunrise.webp') center 38%/cover no-repeat;pointer-events:none}
+body[data-page="accueil"] .shell:before{content:"";position:absolute;z-index:-1;top:0;left:0;right:0;height:850px;background:linear-gradient(0deg,var(--paper) 0%,transparent 28%),linear-gradient(90deg,#e8e5d950,#b4d1e025),url('assets/workspace-tech.webp') center 38%/cover no-repeat;pointer-events:none}
 .header,body[data-page="accueil"] .header{background:#e7edf0ed;border:1px solid #ffffffc9;box-shadow:0 8px 30px #15344312;min-height:76px;padding:10px 3%;margin:0 4%;border-radius:17px;top:12px;color:var(--ink);backdrop-filter:blur(18px)}
 body[data-page="accueil"] .header{margin:26px 4% 0;top:12px;border-radius:20px 20px 0 0;background:#c9dce5e8;border-bottom-color:#ffffff80}
 .header .brand img{background:none;width:145px;height:55px}
@@ -73,3 +73,13 @@ dialog{background:#fffdf8;color:#213940;border-color:#c1cccc}.dialog-head .circl
 @media(max-width:600px){body[data-page="accueil"] .shell:before{height:690px}.header,body[data-page="accueil"] .header{margin:10px 3% 0;min-height:60px;gap:8px}.header .brand img{width:99px}.header .topcta{font-size:10px}.signature-editorial{min-height:595px;padding:45px 6% 158px;align-items:flex-start}.signature-editorial:before{background:linear-gradient(110deg,#f6f1e7fc 0%,#f6f1e7de 37%,#f6f1e77a 62%,#f6f1e712 90%),linear-gradient(0deg,#e3e7e2c9,transparent 40%)}.signature-editorial .signature-photo img{filter:saturate(.85) brightness(1.06);object-position:59% center}.signature-editorial h1{font-size:clamp(41px,11.2vw,61px);margin:20px 0}.signature-editorial p{font-size:14px;line-height:1.65}.signature-editorial .actions{gap:13px}.signature-editorial .signature-link{font-size:11px}.signature-editorial .signature-photo figcaption{bottom:126px;font-size:7px}.horizon-rail{bottom:13px;padding:5px 7px;border-radius:12px}.horizon-rail a{padding:10px 6px;gap:5px}.horizon-rail strong{font-size:11px}.horizon-rail a>span{font-size:8px}.horizon-rail b{font-size:12px}.calm-services{margin-top:22px}.section{padding-top:46px}.calm-services{padding-top:24px}.corporate-footer{margin-top:42px}}
 @media(max-width:359px){.header .brand img{width:80px}.header .topcta{font-size:9px}.signature-editorial h1{font-size:39px}.signature-editorial .actions{gap:10px}.signature-editorial .pill{font-size:11px}.signature-editorial .signature-link{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.signature-editorial .signature-photo img{animation:none!important}}
+
+/* Nom de marque et photographie informatique : palette et composition Horizon conservées. */
+.signature-editorial .brand-title{font-size:clamp(42px,5.15vw,82px);font-weight:500;letter-spacing:-.055em;line-height:1.06;white-space:nowrap;color:#18292d;margin:24px 0}
+.signature-editorial .signature-copy{max-width:730px}
+.signature-editorial .signature-photo{inset:0 0 0 25%;width:75%;height:100%}
+.signature-editorial .signature-photo img{object-position:55% center;filter:saturate(.87) brightness(1.03)}
+.signature-editorial:before{background:linear-gradient(90deg,#f4f0e6 0%,#f4f0e6 23%,#f4f0e6f0 31%,#f4f0e6b0 44%,#f4f0e615 63%,transparent 80%),linear-gradient(0deg,#d9dfd8dd 0%,transparent 30%)}
+.signature-editorial{background:#f4f0e6}
+@media(max-width:850px){.signature-editorial .brand-title{font-size:clamp(36px,6.4vw,58px)}.signature-editorial .signature-photo{inset:0;width:100%}.signature-editorial:before{background:linear-gradient(90deg,#f5f0e6f7,#f5f0e6e0 28%,#f4f0e66a 60%,transparent),linear-gradient(0deg,#dce3dfd9,transparent 34%)}}
+@media(max-width:600px){.signature-editorial .brand-title{font-size:clamp(26px,8.6vw,46px);letter-spacing:-.05em;margin:21px 0}.signature-editorial .signature-photo{inset:0;width:100%;height:100%}.signature-editorial .signature-photo img{object-position:55% 65%;filter:saturate(.82) brightness(1.02)}.signature-editorial:before{background:linear-gradient(180deg,#f5f0e6fa 0%,#f5f0e6f5 24%,#f5f0e6b0 41%,#f5f0e622 66%,#e3e7e2b0 100%)}}
