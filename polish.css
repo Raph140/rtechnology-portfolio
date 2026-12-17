@@ -164,3 +164,7 @@ form label{font-size:13px}
 }
 @media(max-width:359px){.header{gap:6px!important}.header .brand img{width:87px}.header .topcta{font-size:9px}.signature h1{font-size:36px}.signature .pill{font-size:11px}.signature .actions{gap:7px}.expertise-rail small{font-size:9px}.digital-option strong{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.signature-photo img,.whatsapp-pulse,.page-enter{animation:none!important}.digital-browser,.shot img{transition:none!important}}
+
+/* Confort de lecture sur les petits écrans. */
+@media(max-width:520px){.signature{padding-bottom:88px}.photo-label{bottom:68px}.header .brand img{width:116px;height:42px}.expertise-rail small{font-size:11px}.tile-content p,.caption p{font-size:12px}.restored-references .filter{font-size:12px}.caption h3{overflow-wrap:anywhere}.digital-selector-head,.digital-meta{font-size:10px}.corporate-footer .foot-brand img{width:145px}}
+@media(max-width:359px){.header .brand img{width:87px}.expertise-rail small{font-size:10px}.restored-references .filter{font-size:11px}.signature-bottom{font-size:8px}.photo-label{bottom:64px}}
