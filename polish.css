@@ -1,0 +1,166 @@
+
+/* V7 noir — clarté, fluidité et confort mobile. */
+:root{color-scheme:dark;--ink:#f6f4f0;--muted:#b7b9bc;--line:#353638;--red:#d92c40}
+body{background:#101112;color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-wrap:break-word}
+.header{background:#101112f5;box-shadow:0 4px 20px #0002;min-height:76px}
+body[data-page="accueil"] .header{margin-bottom:0;background:#101112f5;border-bottom-color:#ffffff20}
+.header .brand img{width:164px;height:56px}
+.header nav a{font-size:13px;padding:12px 13px}
+.header .topcta{border-color:#777;min-height:44px}
+.header .topcta:hover{border-color:var(--red);background:var(--red)}
+.signature{min-height:clamp(570px,75vh,790px);padding:76px 5% 110px}
+.signature-copy{max-width:680px}
+.signature-copy .eyebrow{font-size:11px;color:#e1e0dc;letter-spacing:.14em}
+.signature h1{font-size:clamp(53px,6vw,92px);letter-spacing:-.052em;line-height:1.06;margin:24px 0}
+.signature p{font-size:16px;line-height:1.75;max-width:470px;color:#d9d9d7}
+.signature .actions{gap:14px}
+.signature .pill{min-height:45px;font-size:13px}
+.signature .hero-outline{background:transparent;border:1px solid #ffffff77;color:#fff;padding:12px 19px}
+.signature .hero-outline:hover{border-color:#fff;background:#ffffff16}
+.signature .reference-hero-link{font-size:12px;padding:10px 0}
+.signature-index{top:32px}
+.signature:before{background:linear-gradient(90deg,#0b0d0efc 0%,#0b0d0ee8 20%,#0b0d0ec7 38%,#0b0d0e44 65%,transparent 100%),linear-gradient(0deg,#101112f5 0%,transparent 26%,transparent 84%,#0b0d0e55)}
+.signature-bottom{font-size:11px}
+.expertise-rail{background:#18191a;padding:19px 4.4%;align-items:stretch}
+.expertise-rail a{align-items:center;min-height:76px}
+.expertise-rail strong{font-size:17px;line-height:1.35}
+.expertise-rail small{font-size:12px;line-height:1.5}
+.expertise-rail a:hover strong{color:#fff}.expertise-rail a:hover b{color:var(--red)}
+.section-head h2,.editorial-text h2,.digital-intro h2{line-height:1.13}
+.section-head p,.editorial-text p,.digital-intro p{font-size:15px;color:var(--muted)}
+.pill,.quiet-link,.digital-option,.filter,.tile-arrow,.caption .circle{transition:background-color .18s,color .18s,border-color .18s,transform .18s}
+.pill:hover{transform:translateY(-1px)}.pill.red:hover{background:#b91e32}.pill.light:hover{border-color:#dadada;color:white}
+.quiet-link:hover{color:#fff;border-color:#fff}
+.shot{position:relative;overflow:hidden;background:#222426}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .25s}
+.tile-visual>.shot img{object-fit:cover;padding:0}
+#dimage .shot img{object-fit:contain}
+.thumb:hover .shot img{transform:scale(1.025)}
+.project,.service-tile{transition:transform .2s ease}
+.caption h3,.tile-content h3{font-weight:600}
+.caption p,.tile-content p{font-size:13px;line-height:1.55;color:var(--muted)}
+.art-thumb{background:#eae9e6}
+.home-reference-grid,.grid{row-gap:24px}
+.reference-intro{line-height:1.65}
+.filter{min-height:40px;font-size:12px}
+.filter:not(.active):hover{border-color:#8f9093;color:#fff}
+.digital-option{min-height:72px}
+.digital-selector-head,.digital-meta{color:#c1c2c2}
+.digital-caption strong{font-size:16px}
+.service button strong{font-size:20px}
+form input,form textarea,form select{min-height:48px;font-size:16px}
+form label{font-size:13px}
+.foot-bottom{padding-right:70px}
+.whatsapp-float{width:56px;height:56px}
+.page-enter{animation:enter .22s ease-out}
+@media(max-width:1100px){.header nav a{font-size:12px;padding:10px 8px}.header .brand img{width:135px}.signature h1{font-size:clamp(52px,6.8vw,76px)}}
+@media(max-width:850px){
+ .shell{padding:0}
+ .contact-bar{min-height:27px;padding:6px 5%;gap:8px}
+ .contact-bar>span{font-size:9px;letter-spacing:.05em}
+ .contact-bar>div{display:flex;gap:0}
+ .contact-bar>div a:not(:first-child){display:none}
+ .contact-bar>div a:first-child{white-space:nowrap;font-size:10px}
+ .header,body[data-page="accueil"] .header{top:0;min-height:65px;padding:8px 5%;margin:0;flex-wrap:nowrap;gap:10px;background:#101112f8}
+ .header .brand img{width:124px;height:43px}
+ .header .topcta{margin-left:auto;font-size:11px;padding:10px 12px!important;min-height:42px}
+ .header .topcta b{display:none}
+ .header .menu{width:44px;height:44px;flex:0 0 44px;display:grid;place-content:center;gap:6px;border:1px solid #494b4e;border-radius:5px;padding:10px}
+ .menu span{display:block;width:20px;height:2px;background:#fff;transition:transform .18s}
+ .menu[aria-expanded="true"] span:first-child{transform:translateY(4px) rotate(45deg)}
+ .menu[aria-expanded="true"] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+ .header nav.open{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;background:#141516;border-radius:0;box-shadow:0 15px 25px #0009;border-bottom:1px solid #444;padding:8px 5% 16px;gap:0}
+ .header nav a{font-size:15px;padding:13px 4px;min-height:44px;border-bottom:1px solid #282a2c}
+ .header nav a.active{box-shadow:none;color:#f05968}
+ .signature{min-height:0;padding:62px 5% 74px}
+ .signature-photo{inset:0}
+ .signature-photo img{object-position:63% center;animation:none}
+ .signature:before{background:linear-gradient(90deg,#090b0ceF,#090b0cc4 50%,#090b0c63),linear-gradient(0deg,#101112 0%,#10111200 38%)}
+ .signature h1{font-size:clamp(43px,8vw,69px)}
+ .signature p{font-size:15px;max-width:440px}
+ .signature-bottom{left:5%;right:5%;padding:16px 0;font-size:10px}
+ .photo-label{bottom:48px;font-size:8px}
+ .expertise-rail{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:10px 5%}
+ .expertise-rail a{min-height:83px;padding:11px 10px;gap:9px;border-bottom:1px solid #343536}
+ .expertise-rail a:nth-child(odd){padding-left:0}
+ .expertise-rail a:nth-child(even){border-right:0}
+ .expertise-rail a:nth-child(n+3){border-bottom:0}
+ .expertise-rail strong{font-size:15px}.expertise-rail small{font-size:11px}
+ .section{padding-left:5%;padding-right:5%;padding-top:54px}
+ .section-head h2,.editorial-text h2{font-size:clamp(33px,6vw,49px)}
+ .section-head{gap:12px}.section-head .quiet-link{min-height:38px;display:inline-flex;align-items:center}
+ .digital-showcase{scroll-margin-top:70px}
+ .digital-selector{display:flex;flex-wrap:wrap;gap:7px}
+ .digital-selector-head{width:100%}
+ .digital-option{flex:1 1 0;min-width:0;min-height:76px}
+ .digital-option strong{font-size:13px}.digital-option small{font-size:11px}
+ .digital-cta{margin-top:8px}
+ .digital-browser{will-change:auto}
+ .filter{min-height:44px}
+ .contact-grid{gap:16px}
+ .corporate-footer{padding:28px 5% 18px}
+ .corporate-footer a:not(.pill){font-size:13px;margin:10px 0}
+ .whatsapp-float{width:52px;height:52px;right:13px;bottom:max(14px,env(safe-area-inset-bottom))}
+}
+@media(max-width:520px){
+ .header .brand img{width:106px;height:40px}
+ .header .topcta{font-size:10px;min-height:40px;padding:9px 10px!important}
+ .header .menu{width:42px;height:42px;flex-basis:42px}
+ .signature{padding:44px 5% 68px}
+ .signature-copy .eyebrow{font-size:9px;letter-spacing:.10em}
+ .signature h1{font-size:clamp(36px,10.8vw,55px);line-height:1.10;margin:18px 0}
+ .signature p{font-size:14px;line-height:1.65;margin:0 0 22px}
+ .signature .actions{gap:10px}
+ .signature .pill{font-size:12px;min-height:45px}
+ .signature .hero-outline{padding:10px 12px}
+ .signature .reference-hero-link{flex-basis:100%;width:max-content;max-width:max-content;min-height:36px}
+ .signature-bottom{font-size:9px;line-height:1.4;gap:10px}
+ .photo-label{font-size:7px;right:5%;bottom:52px}
+ .expertise-rail{padding:7px 5%}
+ .expertise-rail a{gap:7px;min-height:88px;padding:9px 8px}
+ .expertise-rail strong{font-size:13px}
+ .expertise-rail small{font-size:10px;line-height:1.5}
+ .expertise-rail b{display:none}
+ .section{padding-top:44px}
+ .section-head h2,.editorial-text h2,.digital-intro h2{font-size:34px}
+ .section-head p,.editorial-text p,.digital-intro p{font-size:14px}
+ .section-head{margin-bottom:19px}
+ .service-tiles{grid-template-columns:1fr 1fr;gap:16px 10px}
+ .tile-visual{height:auto;aspect-ratio:16/11}
+ .tile-content{padding:12px 0 45px;min-height:173px}
+ .tile-content h3,.caption h3{font-size:14px;line-height:1.4}
+ .tile-content p,.caption p{font-size:11px;line-height:1.5}
+ .tile-arrow,.caption .circle{width:32px;height:32px}
+ .home-reference-grid,.grid{gap:18px 10px}
+ .caption{gap:5px;padding:11px 0}
+ .caption .circle{flex:0 0 30px}
+ .restored-references .filters{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+ .restored-references .filter{padding:8px;font-size:11px;min-height:44px;white-space:normal}
+ .reference-intro{font-size:14px}
+ .digital-option{padding:10px 3px;min-height:80px}
+ .digital-option strong{font-size:12px}
+ .digital-option small{font-size:10px}
+ .digital-caption .quiet-link{display:flex;align-items:center;min-height:40px;font-size:11px}
+ .digital-caption small{font-size:11px}
+ .page-head{padding:32px 5% 22px}
+ .page-head h1{font-size:clamp(36px,10vw,53px)}
+ .page-head p{font-size:14px;line-height:1.7}
+ .service button{padding:17px 13px;grid-template-columns:28px 1fr 23px;gap:8px;min-height:65px}
+ .service button strong{font-size:17px}
+ .service .details{padding-left:49px}
+ .solution-grid{grid-template-columns:1fr}
+ .about-story{padding:22px}
+ .values{gap:9px}
+ .value{padding:14px}
+ .contact-info,form{padding:22px 18px}
+ .cta{margin-left:5%;margin-right:5%;padding:24px}
+ .corporate-footer{grid-template-columns:1fr 1fr;gap:24px 14px;padding-bottom:22px}
+ .corporate-footer .foot-brand{grid-column:1/-1}
+ .corporate-footer .foot-bottom{font-size:10px;padding-right:50px}
+ .corporate-footer h3{font-size:14px}
+ .corporate-footer a:not(.pill),.corporate-footer p{font-size:12px}
+ dialog{max-height:90dvh}
+ #dimage .fullart{height:auto;max-height:62dvh}
+}
+@media(max-width:359px){.header{gap:6px!important}.header .brand img{width:87px}.header .topcta{font-size:9px}.signature h1{font-size:36px}.signature .pill{font-size:11px}.signature .actions{gap:7px}.expertise-rail small{font-size:9px}.digital-option strong{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.signature-photo img,.whatsapp-pulse,.page-enter{animation:none!important}.digital-browser,.shot img{transition:none!important}}
