@@ -64,3 +64,34 @@ body{background:var(--paper);color:var(--ink)}
 @media(max-width:600px){.signature-editorial{grid-template-columns:1fr;padding:36px 5% 28px;gap:25px}.signature-editorial .signature-copy{padding:0}.signature-editorial h1{font-size:clamp(48px,13vw,76px);margin:20px 0;line-height:1.01}.hero-kicker{font-size:9px;letter-spacing:.1em}.signature-editorial p{font-size:14px;max-width:100%;margin-bottom:20px}.signature-editorial .actions{gap:14px}.signature-editorial .signature-photo{aspect-ratio:16/10}.signature-editorial .signature-photo img{object-position:55% 52%}.signature-editorial .signature-photo figcaption{font-size:7px}.calm-services,.calm-about{grid-template-columns:1fr;gap:22px}.calm-services h2,.calm-about h2{font-size:38px;margin:12px 0}.calm-services-intro p,.calm-about p{font-size:14px;margin-bottom:12px}.calm-service-list a{padding:17px 0;grid-template-columns:22px minmax(0,1fr) 22px}.calm-service-list h3{font-size:17px}.calm-service-list p{font-size:12px}.section{padding-top:52px}.calm-services{padding-top:30px}.digital-intro h2,.section-head h2{font-size:36px}.digital-layout{padding-top:15px}.digital-option{min-height:65px;padding:10px 3px}.digital-cta{margin-top:3px}.restored-references .filters{display:flex;gap:4px 15px}.restored-references .filter{min-height:40px;font-size:11px;padding:8px 0}.home-reference-grid .caption h3{font-size:13px}.home-reference-grid .caption{padding:8px 0}.home-reference-grid .art-thumb{padding:8px}.reference-bottom{gap:12px;justify-content:flex-start}.reference-bottom .quiet-link{font-size:11px}.calm-about{margin-top:45px;padding-top:27px}.cta{margin-top:40px}.corporate-footer{margin-top:42px}}
 @media(max-width:359px){.header .brand img{width:87px}.signature-editorial h1{font-size:46px}.signature-editorial .actions{gap:10px}.signature-editorial .pill{font-size:11px}.signature-editorial .signature-link{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.signature-editorial .signature-photo img{transition:none;transform:none!important}}
+
+/* Grande photographie immersive, tons naturels du modèle WOODI. */
+:root{--paper:#0d0e0d;--ink:#f1ede5;--muted:#bcb9b2;--line:#343330;--warm:#c8ae8e;--red:#d72a3d}
+body{background:var(--paper);color:var(--ink)}
+.header,body[data-page="accueil"] .header{background:#0d0e0df7;border-color:#ffffff16}
+.header nav a.active{color:#eee5d8;box-shadow:inset 0 -1px var(--warm)}
+.header nav a:hover,.header nav a:not(.active):hover{color:var(--warm)}
+body[data-page="accueil"] .header{margin-bottom:-83px;background:#0d0e0dc2}
+.signature-editorial{display:flex;position:relative;isolation:isolate;align-items:center;min-height:clamp(650px,88svh,940px);padding:155px 6% 96px;background:#141412;overflow:hidden}
+.signature-editorial .signature-photo{position:absolute;inset:0;z-index:-3;width:100%;height:100%;aspect-ratio:auto;margin:0;pointer-events:none}
+.signature-editorial .signature-photo img{object-fit:cover;object-position:54% 52%;filter:brightness(.91) saturate(.77);animation:none}
+.signature-editorial:before{display:block;content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#090a09ed 0%,#090a09c7 25%,#090a0970 48%,#090a0920 75%),linear-gradient(0deg,#0d0e0d 0%,#0d0e0d00 24%,#0d0e0d00 76%,#090a0966 100%)}
+.signature-editorial .signature-copy{position:relative;max-width:640px;padding:0;color:#f3eee7}
+.hero-kicker{color:#d1c5b4;letter-spacing:.18em}.hero-kicker span{background:var(--warm)}
+.signature-editorial h1{font-size:clamp(58px,6.2vw,96px);letter-spacing:-.045em;line-height:1.05;margin:25px 0}
+.signature-editorial h1 em{color:#f3eee7}
+.signature-editorial p{color:#e0dbd2;font-size:15px;max-width:390px;line-height:1.8;margin-bottom:30px}
+.signature-editorial .pill.red,.digital-cta.pill.red,.cta .pill.red{background:var(--warm);color:#191714}
+.signature-editorial .pill.red b,.digital-cta.pill.red b,.cta .pill.red b{background:#e5d3bd;color:#241d16}
+.signature-editorial .pill.red:hover,.digital-cta.pill.red:hover,.cta .pill.red:hover{background:#decaaf}
+.signature-editorial .signature-link{color:#f1e9db;border-color:#c8ae8e80}
+.signature-editorial .signature-photo figcaption{z-index:2;bottom:16px;right:5%;left:auto;background:none;padding:0;color:#c7c4bf;font-size:9px}
+.calm-services{margin-top:0;padding-top:42px}
+.eyebrow{color:#c2b9aa}.eyebrow:before{background:var(--warm)}
+.calm-number,.calm-arrow{color:var(--warm)}.calm-service-list a:hover{color:var(--warm)}
+.restored-references .filter.active,.restored-references .filter:hover{border-bottom-color:var(--warm)}
+.digital-option.active .digital-no,.digital-option.active .digital-arr{color:var(--warm)}.digital-option.active{border-color:var(--warm)}
+.corporate-footer{background:#171715;border-color:#343330}
+.cta{background:#191916;border-color:#343330}
+@media(max-width:850px){body[data-page="accueil"] .header{margin-bottom:-65px;background:#0d0e0de8}.header nav.open{background:#121310}.signature-editorial{min-height:650px;padding:125px 6% 75px}.signature-editorial .signature-photo img{object-position:62% 50%}.signature-editorial:before{background:linear-gradient(90deg,#090a09df,#090a09a0 48%,#090a0938),linear-gradient(0deg,#0d0e0d 0%,#0d0e0d00 38%)}.signature-editorial h1{font-size:clamp(52px,8vw,72px)}}
+@media(max-width:600px){.signature-editorial{min-height:570px;padding:115px 6% 65px;align-items:flex-start}.signature-editorial .signature-photo{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}.signature-editorial .signature-photo img{object-position:64% center;filter:brightness(.84) saturate(.8)}.signature-editorial:before{background:linear-gradient(90deg,#090a09dc,#090a0999 65%,#090a0940),linear-gradient(0deg,#0d0e0d 0%,#0d0e0d70 18%,transparent 48%)}.signature-editorial h1{font-size:clamp(44px,11.7vw,65px);margin:23px 0;line-height:1.06}.hero-kicker{font-size:9px;letter-spacing:.12em}.signature-editorial p{font-size:15px;max-width:330px;margin-bottom:25px}.signature-editorial .signature-photo figcaption{bottom:15px;font-size:8px}.signature-editorial .actions{gap:14px}.signature-editorial .signature-copy{padding:0}.calm-services{padding-top:30px}}
